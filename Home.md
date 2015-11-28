@@ -18,7 +18,7 @@
 4. UIbootstrap 0.14.2(angularjs用に使いやすくしたbootstrap)  
 
 ### 参考URL
--angularJS　入門編
+-angularJS　入門編　　
 1. [ドットインストール](http://dotinstall.com/lessons/todo_angularjs/8301)  
 2. [初心者のためのangularJS](http://designup.jp/angularjs-getstarted-337/)  
 3. [初めてのspringbootをangularJSで](http://masatoshitada.hatenadiary.jp/entry/2014/12/20/164258)　　
