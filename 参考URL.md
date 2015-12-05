@@ -1,0 +1,22 @@
+### AngularJs関連  　　
+1. [[書籍]AngularJS　アプリケーションプログラミング](http://www.amazon.co.jp/dp/4774175684)    
+2. [ドットインストール](http://dotinstall.com/lessons/todo_angularjs/8301)  
+3. [初心者のためのangularJS](http://designup.jp/angularjs-getstarted-337/)  
+4. [初めてのspringbootをangularJSで](http://masatoshitada.hatenadiary.jp/entry/2014/12/20/164258)　　
+
+### SpringBoot関連
+1. [[書籍]はじめてのSpringBoot](http://www.amazon.co.jp/dp/4777518655)  
+
+### JavaScript関連
+1. [基本編](http://divide-et-impera.org/archives/1921)    　　　　　　　　　
+2. [モダン型](http://qiita.com/kaiinui/items/22a75d2adc56a40da7b7) 
+
+### Java関連
+1. [[書籍]わかりやすいJavaEE入門](http://www.amazon.co.jp/dp/4798042161)  
+
+### ElasticSearch関連
+
+### RestAPI関連
+1. [[書籍]Web API: The Good Parts](http://www.amazon.co.jp/dp/4873116864)  
+
+
