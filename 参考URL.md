@@ -30,7 +30,12 @@
 1. [ツリー構造テーブルってこんな感じ](http://fuminori14.hatenablog.com/entry/20120920/1348147599)  
 1. [ツリー構造テーブルでの検索とか](http://blog.neo.jp/dnblog/index.php?module=Blog&action=Entry&blog=pg&entry=3955&rand=19e69)
 
-### DB設計・クラス設計関連
-1. [デザインパターン・設計原則等のまとめサイト > Strategic Choice](http://d.hatena.ne.jp/asakichy/)
-1. [交差表パターン（デシジョンテーブル的なものを (行の区分,列の区分,値) の形式で表現する）](http://masuda220.jugem.jp/?eid=20)
-1. [『SQLアンチパターン』読書会まとめ](http://qiita.com/iwata@github/items/9a47ddababd8e0a82662)
+### 設計（DB設計、クラス設計、etc）全般
+1. デザインパターン等
+  1. [デザインパターン・設計原則等のまとめサイト > Strategic Choice](http://d.hatena.ne.jp/asakichy/)
+  1. [『SQLアンチパターン』読書会まとめ](http://qiita.com/iwata@github/items/9a47ddababd8e0a82662)
+  1. [交差表パターン（デシジョンテーブル的なものを (行の区分,列の区分,値) の形式で表現する）](http://masuda220.jugem.jp/?eid=20)
+1. ドメイン駆動設計(DDD)
+  1. [概念モデリング再入門 + DDD](http://www.slideshare.net/hirojug/ddd-20150803)
+  1. [ドメインモデルの育て方](http://www.slideshare.net/masuda220/ss-36548248)
+  1. [3週連続DDDその1 ドメイン駆動設計の基本を理解する](http://www.slideshare.net/masuda220/ddd-52339527)
