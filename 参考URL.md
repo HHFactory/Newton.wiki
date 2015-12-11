@@ -14,6 +14,13 @@
 ### Java関連
 1. [[書籍]わかりやすいJavaEE入門](http://www.amazon.co.jp/dp/4798042161)  
 
+#### コーディング関連
+1. [[書籍]リーダブルコード――より良いコードを書くためのシンプルで実践的なテクニック](http://www.amazon.co.jp/dp/4873115655/)
+1. [Google Java Style (非公式和訳)](https://kazurof.github.io/GoogleJavaStyle-ja/)
+  * [5.3 キャメルケースの定義](https://kazurof.github.io/GoogleJavaStyle-ja/#s5-3-camel-case)
+    * (ex) “XML HTTP request” → ○ XmlHttpRequest / × XMLHTTPRequest
+    * (ex) “new customer ID” → ○ newCustomerId / × newCustomerID
+
 ### ElasticSearch関連
 
 ### RestAPI関連
@@ -21,6 +28,4 @@
 
 ### DB関連
 1. [ツリー構造テーブルってこんな感じ](http://fuminori14.hatenablog.com/entry/20120920/1348147599)  
-1. [ツリー構造テーブルでの検索とか](http://blog.neo.jp/dnblog/index.php?module=Blog&action=Entry&blog=pg&entry=3955&rand=19e69)   
-
-
+1. [ツリー構造テーブルでの検索とか](http://blog.neo.jp/dnblog/index.php?module=Blog&action=Entry&blog=pg&entry=3955&rand=19e69)
