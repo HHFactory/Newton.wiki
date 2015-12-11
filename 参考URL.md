@@ -29,3 +29,8 @@
 ### DB関連
 1. [ツリー構造テーブルってこんな感じ](http://fuminori14.hatenablog.com/entry/20120920/1348147599)  
 1. [ツリー構造テーブルでの検索とか](http://blog.neo.jp/dnblog/index.php?module=Blog&action=Entry&blog=pg&entry=3955&rand=19e69)
+
+### DB設計・クラス設計関連
+1. [デザインパターン・設計原則等のまとめサイト > Strategic Choice](http://d.hatena.ne.jp/asakichy/)
+1. [交差表パターン（デシジョンテーブル的なものを (行の区分,列の区分,値) の形式で表現する）](http://masuda220.jugem.jp/?eid=20)
+1. [『SQLアンチパターン』読書会まとめ](http://qiita.com/iwata@github/items/9a47ddababd8e0a82662)
