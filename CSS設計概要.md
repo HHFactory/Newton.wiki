@@ -1,3 +1,5 @@
+まずはこれを読め  
+[CSS設計の教科書](http://www.amazon.co.jp/dp/4844336355)  
 ### CSSの基礎  
 まずはCSSがあたる理屈を把握  
 [カスケーディングと詳細度](http://pepabo.github.io/css/specificity/)   
