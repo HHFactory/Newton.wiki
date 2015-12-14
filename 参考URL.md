@@ -12,7 +12,9 @@
 2. [モダン型](http://qiita.com/kaiinui/items/22a75d2adc56a40da7b7) 
 
 ### Java関連
-1. [[書籍]わかりやすいJavaEE入門](http://www.amazon.co.jp/dp/4798042161)  
+1. [[書籍]わかりやすいJavaEE入門](http://www.amazon.co.jp/dp/4798042161)
+1. [DDD の Java EE 実装サンプル - Cargo Tracker を読み解く](http://qiita.com/opengl-8080/items/4f8938c65d8a2b7e50d0)  
+1. [【Spring 4.0 対応】Spring Boot と Spring MVC と Spring Data JPA を使って Web API を作成する (3) - 世界のやまさ](http://blog.nnasaki.com/entry/spring4/3)
 
 #### コーディング関連
 1. [[書籍]リーダブルコード――より良いコードを書くためのシンプルで実践的なテクニック](http://www.amazon.co.jp/dp/4873115655/)
