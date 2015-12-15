@@ -12,7 +12,7 @@
 2. [モダン型](http://qiita.com/kaiinui/items/22a75d2adc56a40da7b7) 
 
 ### Java関連
-1. [[書籍]わかりやすいJavaEE入門](http://www.amazon.co.jp/dp/4798042161)
+1. [[書籍]わかりやすいJavaEEウェブシステム入門](http://www.amazon.co.jp/dp/4798042161) (JavaEE7)
 1. [DDD の Java EE 実装サンプル - Cargo Tracker を読み解く](http://qiita.com/opengl-8080/items/4f8938c65d8a2b7e50d0)  
 1. [【Spring 4.0 対応】Spring Boot と Spring MVC と Spring Data JPA を使って Web API を作成する (3) - 世界のやまさ](http://blog.nnasaki.com/entry/spring4/3)
 
@@ -22,6 +22,7 @@
   * [5.3 キャメルケースの定義](https://kazurof.github.io/GoogleJavaStyle-ja/#s5-3-camel-case)
     * (ex) “XML HTTP request” → ○ XmlHttpRequest / × XMLHTTPRequest
     * (ex) “new customer ID” → ○ newCustomerId / × newCustomerID
+1. [Naming -名前付け- - Qiita](http://qiita.com/Koki_jp/items/f3d3e824f98d182d4100)
 
 ### ElasticSearch関連
 
@@ -38,6 +39,8 @@
   1. [『SQLアンチパターン』読書会まとめ](http://qiita.com/iwata@github/items/9a47ddababd8e0a82662)
   1. [交差表パターン（デシジョンテーブル的なものを (行の区分,列の区分,値) の形式で表現する）](http://masuda220.jugem.jp/?eid=20)
 1. ドメイン駆動設計(DDD)
+  1. [[書籍]実践ドメイン駆動設計](http://www.amazon.co.jp/dp/479813161X/)
+  1. [ドメイン駆動設計: IDDDに登場するサンプルコードのModule構成をまとめてみた - Qiita](http://qiita.com/suin/items/8ff2d3b99af795cd03f2)
   1. [概念モデリング再入門 + DDD](http://www.slideshare.net/hirojug/ddd-20150803)
   1. [ドメインモデルの育て方](http://www.slideshare.net/masuda220/ss-36548248)
   1. [3週連続DDDその1 ドメイン駆動設計の基本を理解する](http://www.slideshare.net/masuda220/ddd-52339527)
