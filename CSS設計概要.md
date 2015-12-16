@@ -24,21 +24,23 @@
 詳細度の点数計算は下記ページで確認できる  
 [CSS詳細度計算](http://specificity.keegan.st/)  
 
+***
+### レイヤーCSSの基本
+レイヤーを使用することで
+
+
+
+
 ### NewtonのCSS設計方針  
 同一詳細度かつHTMLの構造に依存しないようクラスセレクタを使用。ナビゲーションバーなど、ページ内で1つしか現れないものについてはIDセレクタを使用する。　　
 それ以外のセレクタは基本的に使用不可とする。　　
-
-1. レイヤーの考え方（MCSS）   
-CSSをレイヤー単位で構成することで、保守性・拡張性を高める。  
-Foundationレイヤー  
 
 
 [FLOCSS](https://github.com/hiloki/flocss)  
 命名規則などは上記をベース概念とする。  
 細かいところは別途・・・   
 
-Sassを使ってみよう！  
-cssを色々いい感じに作れるやつ。　　
+Sassを使ってみよう!      　　
 [Sassってなに](http://liginc.co.jp/web/html-css/css/56599)  
 [Sassのスライド](http://webnaut.jp/markup/663.html)  
 
