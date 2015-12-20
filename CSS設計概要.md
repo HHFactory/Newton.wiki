@@ -24,6 +24,8 @@
 詳細度の点数計算は下記ページで確認できる  
 [CSS詳細度計算](http://specificity.keegan.st/)  
 
+[その他参考](http://www.slideshare.net/horiguchiseito/master-architecture-forcss)  
+
 ***
 ### レイヤーCSSの基本
 レイヤーを使用することで
